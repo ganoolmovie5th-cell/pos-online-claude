@@ -52,6 +52,14 @@ export default function RootLayout({
       </head>
       <GoogleTagManager gtmId="GTM-NK4MLR6T" />
       <body>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-NK4MLR6T"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
         <AppProvider>
           {children}
           <RegisterSW />
