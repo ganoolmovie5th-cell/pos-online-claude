@@ -125,7 +125,7 @@ src/
     format.ts, types.ts, receipt.ts, offline.ts
 supabase/
   schema.sql              → tabel inti + RLS + trigger
-  migration-v2..v9.sql    → fitur lanjutan + perbaikan (jalankan berurutan)
+  migration-v2..v11.sql    → fitur lanjutan + perbaikan (jalankan berurutan)
   seed-admin.sql          → akun admin siap pakai
   functions/daily-report  → kerangka Edge Function laporan harian
 e2e/                      → uji Playwright (alur inti terverifikasi di produksi)
