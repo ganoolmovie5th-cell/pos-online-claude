@@ -79,7 +79,8 @@ export default function Home() {
       </section>
 
       <footer className="border-t border-slate-200 py-8 text-center text-sm text-slate-500 dark:border-slate-800 dark:text-slate-400">
-        {t("home.footer")}
+        {t("home.footer")}{" · "}
+        <Link href="/privasi" className="hover:underline">{t("home.privacy")}</Link>
       </footer>
     </main>
   );

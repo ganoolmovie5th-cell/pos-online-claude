@@ -1,5 +1,13 @@
+import type { Metadata } from "next";
 import Sidebar from "@/components/Sidebar";
 import { requireBusiness } from "@/lib/auth";
+
+export const metadata: Metadata = {
+  title: "Dashboard — POS Online",
+  description: "Dashboard POS Online: kasir, produk, stok, dan laporan penjualan bisnismu.",
+  alternates: { canonical: null },
+  robots: { index: false, follow: false },
+};
 
 export default async function DashboardLayout({
   children,

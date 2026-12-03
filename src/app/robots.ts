@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
       // Area privat tak perlu diindeks
-      disallow: ["/dashboard", "/admin", "/login", "/suspended"],
+      disallow: ["/dashboard", "/admin"],
     },
     sitemap: `${BASE}/sitemap.xml`,
   };

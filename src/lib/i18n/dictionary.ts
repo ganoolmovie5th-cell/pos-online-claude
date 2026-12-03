@@ -36,6 +36,7 @@ const base = {
     "home.feature.revenue.desc":
       "Dashboard ringkas: penjualan hari ini dan produk terlaris.",
     "home.footer": "POS Online — kasir untuk semua industri.",
+    "home.privacy": "Kebijakan Privasi",
 
     // sidebar
     "menu.dashboard": "Dashboard",
@@ -89,6 +90,7 @@ const base = {
     "home.feature.revenue.desc":
       "A compact dashboard: today's sales and best-selling products.",
     "home.footer": "POS Online — a cashier for every industry.",
+    "home.privacy": "Privacy Policy",
 
     "menu.dashboard": "Dashboard",
     "menu.kasir": "Checkout",
