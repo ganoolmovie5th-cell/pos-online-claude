@@ -42,6 +42,7 @@ export default function PrivasiPage() {
             <li>Cookie sesi Supabase agar kamu tetap masuk.</li>
             <li>Google Tag Manager dan Google Analytics: mencatat halaman yang dibuka, jenis perangkat, dan perkiraan lokasi.</li>
             <li>Vercel Analytics: statistik kunjungan dan performa halaman.</li>
+            <li>Resend: dipakai untuk mengirim laporan harian lewat email. Alamat email dan ringkasan penjualan bisnis kamu diteruskan ke layanan ini saat laporan dikirim.</li>
           </ul>
           <p className="mt-2">Cookie analitik bisa kamu tolak atau hapus lewat pengaturan browser.</p>
         </section>
