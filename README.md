@@ -138,3 +138,13 @@ e2e/                      → uji Playwright (alur inti terverifikasi di produks
 - Offline: antre transaksi + cache katalog, bukan offline-first penuh (tanpa sinkronisasi dua arah).
 - Belum termasuk: payment gateway asli, printer thermal, notifikasi email otomatis (baru kerangka).
 - Signup butuh verifikasi email bila "Confirm email" aktif di Supabase.
+
+## QA
+
+```bash
+./node_modules/.bin/tsc --noEmit
+npm run lint
+npm run build
+```
+
+`e2e/` needs live Supabase credentials and a running server. Not runnable offline.
